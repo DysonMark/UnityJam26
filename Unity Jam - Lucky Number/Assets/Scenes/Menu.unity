@@ -1877,12 +1877,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: caa7ac760ab89b641acda66e6760331a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingDice
-  bobAmount: 6
-  bobSpeed: 0.8
+  bobAmount: 5
+  bobSpeed: 0.1
   swayAmount: 3
-  swaySpeed: 0.53
+  swaySpeed: 0.01
   tiltAmount: 1.5
-  tiltSpeed: 0.67
+  tiltSpeed: 0.2
   phaseOffset: 0
   phaseFromSiblingIndex: 0
   phasePerSibling: 0.25
